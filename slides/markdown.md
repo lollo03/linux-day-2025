@@ -227,3 +227,6 @@ Senza andare troppo nel dettaglio:
 
 ----
 
+<x-section-title>Chat Control</x-section-title> 
+
+La **Child Sexual Abuse Regulation** (CSAR) o **Chat Control** è un proposta di legge Europea che mira a prevenire l'abuso minorile tramite una serie di misure, **inclusa** l'implementazione di un sistema di **rivelazione automatico** del materiale pedopornografico (**CSAM**) da parte delle piattaforme digitali che operano in Unione Europea
