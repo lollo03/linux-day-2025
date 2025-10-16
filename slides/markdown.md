@@ -24,6 +24,7 @@
 
 - **Metadato**: è un dato che descrive una qualche proprietà di un altro dato
 - **Backdoor**: è un metodo, spesso segreto, per passare oltre (aggirare, bypassare) la normale autenticazione in un prodotto, un sistema informatico, un crittosistema o un algoritmo
+- **criptografia end-to-end**: è un modo per assicurasi che i contenuti di un messaggio siano visibili solo a mittente e destinatario
 
 ---
 
@@ -94,6 +95,12 @@ Nel maggio **2016** viene pubblicata sulla gazzetta ufficiale dell'UE la **GDPR*
 
 L'obbiettivo è quello di **proteggere** i dati dei cittadini UE dalle aziende **a prescindere** dal luogo in cui i dati sono trattati e dalla sede legale
 
+Si è cercato di introdurre il concetto di **“privacy by design and by default”**
+
+<aside class="notes">
+    "privacy by design and by default" concetto importantissimo per dopo
+</aside>
+
 ----
 
 <x-section-title>GDPR</x-section-title> 
@@ -148,8 +155,75 @@ Il cambio di rotta dal GDPR inizia a farsi vedere <!-- .element: class="fragment
 
 ---
 
+<x-section-title>Europe going dark</x-section-title> 
+
 # Europe going dark
 ### No, non parliamo del meme
+
+----
+
+<x-section-title>Europe going dark</x-section-title> 
+
+Il termine si riferisce ad **accesso dibattito** in Europa: 
+
+le **agenzia di sicurezza** sono **preoccupate** sulla diffusione di tecnologie come la criptografia **end-to-end** che permettono solo al mittente ed al destinatario di leggere un messaggio.
+
+----
+
+<x-section-title>HLG</x-section-title> 
+
+## La soluzione?
+
+La Commissione Europea ha istituito un **High-Level Group** (HLG) composto principalmente da rappresentanti delle forze dell'ordine per esplorare vie **legali e tecniche** per permettere alle autorità di **aggirare la criptografia**
+
+<aside class="notes">
+    WTF??!
+</aside>
+
+----
+
+<x-section-title>HLG</x-section-title> 
+
+Nella pratica, alcune delle **raccomandazione** dell'HLG che si possono leggere nel documento pubblicato il 15 novembre 2024 includono:
+
+- L'**alleggerimento** delle leggi sulla **conservazione dei dati**
+- **"Lawful Access by Design"** ovvero l'integrazione di un modo per permettere alle forze dell'ordine di aggirare la criptografia
+
+In pratica, una **backdoor** di stato
+
+<aside class="notes">
+    come siamo arrivati qua dal privacy by design?!
+    Non più store now, decrypt later... ma direttamente decrypt and store?!
+</aside>
+
+----
+
+<x-section-title>HLG</x-section-title> 
+
+Ma non è finita qua, HLG è stato **criticato** su altri due importantissimi punti:
+
+- La **completa mancanza di trasparenza** nel processo
+- Secondo **l'European Digital Rights association** (EDRi) sono stati invitate nelle riunioni private esponenti dell'industria della sorveglianza
+
+<aside class="notes">
+    quest'ultima cosa da prendere con le pinze, EDRi affidabile ma non ho trovato troppe prove
+</aside>
+
+----
+
+Ci sono stati **casi simili** di tentativi di inserire una backdoor di stato? Ovviamente **si**
+
+Senza andare troppo nel dettaglio:
+- **NSA**
+- **Dual elliptic curve**
+- **Snowden** 
+
+---
+
+<x-section-title>Chat Control</x-section-title> 
+
+# Chat control
+### Qualcuno pensi ai bambini
 
 ----
 
