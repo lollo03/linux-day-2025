@@ -2,7 +2,7 @@
 
 **Lorenzo Andreasi**
 
-- Studente di ingegneria informatica
+- Studente di Ingegneria Informatica
 - Amante dell'open source 
 - Sensibile alle tematiche riguardanti la privacy online
 - Membro del POuL
@@ -11,7 +11,7 @@
 
 ----
 
-## Obbiettivi del talk
+## Obiettivi del talk
 
 - Analizzare lo **stato attuale** della normativa europea in tema di privacy come **GDPR** ed **AI Act**
 - **Europe Going Dark** & **HLG**
@@ -23,7 +23,7 @@
 ## Definizioni
 
 - **Backdoor**: è un metodo, spesso segreto, per passare oltre (aggirare, bypassare) la normale autenticazione in un prodotto, un sistema informatico, un crittosistema o un algoritmo
-- **criptografia end-to-end** (E2EE): è un modo per assicurasi che i contenuti di un messaggio siano visibili solo a mittente e destinatario
+- **criptografia end-to-end** (E2EE): è un modo per assicurarsi che i contenuti di un messaggio siano visibili solo a mittente e destinatario
 
 ---
 
@@ -127,7 +127,7 @@ Il GDPR diventa un **esempio di legislazione** che viene ripreso da molti altri 
 
 <x-section-title>AI Act</x-section-title> 
 
-Proposta nel **2021** e approvata nel **2024** punta a regolare i possibili **rischi** che comporta l'**intelligenza artificiale** per i i cittadini UE
+Proposta nel **2021** e approvata nel **2024** punta a regolare i possibili **rischi** che comporta l'**intelligenza artificiale** per i cittadini UE
 
 ----
 
@@ -163,7 +163,7 @@ Il cambio di rotta dal GDPR inizia a farsi vedere <!-- .element: class="fragment
 
 <x-section-title>Europe going dark</x-section-title> 
 
-Il termine si riferisce ad **accesso dibattito** in Europa: 
+Il termine si riferisce ad **acceso dibattito** in Europa: 
 
 le **agenzia di sicurezza** sono **preoccupate** sulla diffusione di tecnologie come la criptografia **end-to-end** che permettono solo al mittente ed al destinatario di leggere un messaggio.
 
@@ -183,7 +183,7 @@ La Commissione Europea ha istituito un **High-Level Group** (HLG) composto princ
 
 <x-section-title>HLG</x-section-title> 
 
-Nella pratica, alcune delle **raccomandazione** dell'HLG che si possono leggere nel documento pubblicato il 15 novembre 2024 includono:
+Nella pratica, alcune delle **raccomandazioni** dell'HLG che si possono leggere nel documento pubblicato il 15 novembre 2024 includono:
 
 - L'**alleggerimento** delle leggi sulla **conservazione dei dati**
 - **"Lawful Access by Design"** ovvero l'integrazione di un modo per permettere alle forze dell'ordine di aggirare la criptografia
@@ -269,7 +269,7 @@ Quali sono le principali **critiche** mosse?
 
 <x-section-title>Chat Control</x-section-title> 
 
-Un'altro obbligo **imposto** dalla CSAR (nella versione del 24 luglio 2025) sarebbe quello della "**verifica dell'età e le misure di valutazione dell'età**" per accedere a contenuti ritenuti sensibili
+Un altro obbligo **imposto** dalla CSAR (nella versione del 24 luglio 2025) sarebbe quello della "**verifica dell'età e delle misure di valutazione dell'età**" per accedere a contenuti ritenuti sensibili
 
 Anche su questo punto sono state mosse importanti **critiche**
 
@@ -289,7 +289,7 @@ Per esempio:
 **Purtroppo**, abbiamo degli **esempi** concreti:
 - Nel Regno Unito sono stati "**censurati**" video riguardanti la guerra Russo-Ucraina ed il genocidio in Palestina
 - In Australia i cittadini dovranno verificare l'eta **prima** di usare un **motore di ricerca**
-- Nel Regno Unito si sta già parlando ad una **stretta legislativa** alle VPN
+- Nel Regno Unito si sta già parlando ad una **stretta legislativa** sulle VPN
 
 ----
 
@@ -322,14 +322,14 @@ La **reazione** mondo FOSS è stata **unita e decisa**:
 - Ad esempio, Signal minaccia di **non operare** più in UE in caso di chat control
 
 <aside class="notes">
-    d'altronde, Free come free speach 
+    d'altronde, Free come free speech 
 </aside>
 
 ----
 
 <x-section-title>Ruolo del FOSS</x-section-title> 
 
-App di messaggistica FOSS e Self-hosted **bypassarebbero** la legge:
+App di messaggistica FOSS e Self-hosted **bypasserebbero** la legge:
 
 - Cosa potrebbe fare poi l'UE? **Obbligarci** ad usare app di messaggistica approvate?
 - **Esattamente** cosa ricade in questa legge? Il mio client mail che supporta **PGP** dovrebbe essere incluso?
