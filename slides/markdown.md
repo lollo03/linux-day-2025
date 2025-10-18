@@ -250,8 +250,10 @@ Quali sono le principali **critiche** mosse?
 - Il rischio di **falsi positivi** (e negativi) è troppo alto, si parlerebbe di migliaia di falsi positivi al giorno
 
 <aside class="notes">
-    secondo gli accademici della CSA Academia Open Letter, la tecnologia necessaria per CSAR arriverà tra 10-20 anni
+    secondo gli accademici (807) della CSA Academia Open Letter, la tecnologia necessaria per CSAR arriverà tra 10-20 anni
     il perchè viene spiegato molto in dettaglio nella suddetta lettera
+
+    lettera firmata anche da: Agosta, Barenghi, Pelosi, Periello, Zanero
 </aside>
 
 ----
