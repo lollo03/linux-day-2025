@@ -298,7 +298,7 @@ Un rilevamento **positivo** comporta:
 1) La verifica **manuale** del contenuto da parte di un ente esterno
 2) In caso di conferma, la **segnalazione** alle forze dell'ordine
 3) **Segnalazione** da parte delle forze dell'ordine al **PM** che provvede all'iscrizione della notizia di reato
-4) Avvio delle **indagini**
+4) Avvio delle **indagini preliminari**
 
 ----
 
@@ -380,9 +380,9 @@ Per esempio:
 <x-section-title>Chat Control</x-section-title> 
 
 **Purtroppo**, abbiamo degli **esempi** concreti:
-- Nel Regno Unito sono stati "**censurati**" video riguardanti la guerra Russo-Ucraina ed il genocidio in Palestina
-- In Australia i cittadini dovranno verificare l'eta **prima** di usare un **motore di ricerca**
-- Nel Regno Unito si sta già parlando ad una **stretta legislativa** sulle VPN
+- Nel Regno Unito sono stati "**censurati**" video riguardanti la guerra Russo-Ucraina ed il genocidio in Palestina <small>[](https://www.bbc.com/news/articles/cj3l0e4vr0ko)</small>
+- In Australia i cittadini dovranno verificare l'eta **prima** di usare un **motore di ricerca** <small>[](https://www.abc.net.au/news/2025-07-11/age-verification-search-engines/105516256)</small>
+- Nel Regno Unito si sta già parlando ad una **stretta legislativa** sulle VPN <small>[](https://www.bbc.com/news/articles/cn438z3ejxyo)</small>
 
 ----
 
