@@ -114,7 +114,7 @@ Le deroghe sono definite dalla GDPR stessa o altre disposizioni di legge, **è r
 
 <x-section-title>GDPR</x-section-title> 
 
-Il GDPR diventa un **esempio di legislazione** che viene ripreso da molti altri stati, un esempio è la legislazione in **California** e **Gran Bretagna**
+La GDPR diventa un **esempio di legislazione** che viene ripreso da molti altri stati, un esempio è la legislazione in **California** e **Gran Bretagna**
 
 ----
 
@@ -150,7 +150,7 @@ Il riconoscimento facciale in tempo reale è formalmente vietato **ma** può ess
 
 Inoltre, AI Act **non** si applica a sistemi IA "usati esclusivamente per scopi militari o di difesa" e può essere sovrascritto da legislazione locale per motivi di **sicurezza nazionale** o **attività di intelligence**
 
-Il cambio di rotta dal GDPR inizia a farsi vedere <!-- .element: class="fragment" -->
+Il cambio di rotta dalla GDPR inizia a farsi vedere <!-- .element: class="fragment" -->
 
 ---
 
