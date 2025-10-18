@@ -22,9 +22,8 @@
 
 ## Definizioni
 
-- **Metadato**: è un dato che descrive una qualche proprietà di un altro dato
 - **Backdoor**: è un metodo, spesso segreto, per passare oltre (aggirare, bypassare) la normale autenticazione in un prodotto, un sistema informatico, un crittosistema o un algoritmo
-- **criptografia end-to-end**: è un modo per assicurasi che i contenuti di un messaggio siano visibili solo a mittente e destinatario
+- **criptografia end-to-end** (E2EE): è un modo per assicurasi che i contenuti di un messaggio siano visibili solo a mittente e destinatario
 
 ---
 
@@ -211,7 +210,7 @@ Ma non è finita qua, HLG è stato **criticato** su altri due importantissimi pu
 
 ----
 
-Ci sono stati **casi simili** di tentativi di inserire una backdoor di stato? Ovviamente **si**
+Ci sono stati **casi simili**? Ovviamente **si**
 
 Senza andare troppo nel dettaglio:
 - **NSA**
@@ -230,3 +229,121 @@ Senza andare troppo nel dettaglio:
 <x-section-title>Chat Control</x-section-title> 
 
 La **Child Sexual Abuse Regulation** (CSAR) o **Chat Control** è un proposta di legge Europea che mira a prevenire l'abuso minorile tramite una serie di misure, **inclusa** l'implementazione di un sistema di **rivelazione automatico** del materiale pedopornografico (**CSAM**) da parte delle piattaforme digitali che operano in Unione Europea
+
+----
+
+<x-section-title>Chat Control</x-section-title> 
+
+Quali sono le principali **critiche** mosse?
+
+- Chat control è un rischio per la **privacy**
+- Chat control **non** risolve il problema
+- Chat control diventerebbe un **pericoloso** precedente
+
+----
+
+<x-section-title>Chat Control</x-section-title> 
+
+É un rischio per la **privacy** perché: 
+- Il "**Client Side Scanning**" (CSS) andrebbe a minare la base fondamentale della **E2EE**
+- Se effettivamente questa tecnologia venisse implementata, c'è un altissimo rischio di **abuso**
+- Il rischio di **falsi positivi** (e negativi) è troppo alto, si parlerebbe di migliaia di falsi positivi al giorno
+
+<aside class="notes">
+    secondo gli accademici della CSA Academia Open Letter, la tecnologia necessaria per CSAR arriverà tra 10-20 anni
+    il perchè viene spiegato molto in dettaglio nella suddetta lettera
+</aside>
+
+----
+
+<x-section-title>Chat Control</x-section-title> 
+
+**Non** risolve il problema perché:
+- La tecnologia che **non** da falsi negativi **non esiste**
+- Le **risorse** delle forze dell'ordine sarebbero dirottate nell'inseguimento dei **falsi positivi**
+- Allo stato attuale la tecnologia di detection può essere **facilmente aggirata**
+
+----
+
+<x-section-title>Chat Control</x-section-title> 
+
+Un'altro obbligo **imposto** dalla CSAR (nella versione del 24 luglio 2025) sarebbe quello della "**verifica dell'età e le misure di valutazione dell'età**" per accedere a contenuti ritenuti sensibili
+
+Anche su questo punto sono state mosse importanti **critiche**
+
+----
+
+<x-section-title>Chat Control</x-section-title> 
+
+Per esempio:
+- Rischi ancora maggiori per la **privacy** 
+- Facilmente **bypassabile**, esistono le VPN
+- Potrebbe limitare **fortemente** la libertà di informazione
+
+----
+
+<x-section-title>Chat Control</x-section-title> 
+
+**Purtroppo**, abbiamo degli **esempi** concreti:
+- Nel Regno Unito sono stati "**censurati**" video riguardanti la guerra Russo-Ucraina ed il genocidio in Palestina
+- In Australia i cittadini dovranno verificare l'eta **prima** di usare un **motore di ricerca**
+- Nel Regno Unito si sta già parlando ad una **stretta legislativa** alle VPN
+
+----
+
+## Cosa possiamo fare?
+
+- **Informarci**
+- Informare gli **altri**
+- Avvalerci dei nostri **diritti** da cittadini UE
+
+[fightchatcontrol.eu](https://fightchatcontrol.eu/) per tutte le info
+
+<aside class="notes">
+    parla della possibilità di mandare email ai MEP
+</aside>
+
+---
+
+<x-section-title>Ruolo del FOSS</x-section-title> 
+
+# FOSS
+### Ed il suo ruolo in tutto questo
+
+----
+
+<x-section-title>Ruolo del FOSS</x-section-title> 
+
+La **reazione** mondo FOSS è stata **unita e decisa**:
+
+- Bisogna fare qualcosa, ed in fretta
+- Ad esempio, Signal minaccia di **non operare** più in UE in caso di chat control
+
+<aside class="notes">
+    d'altronde, Free come free speach 
+</aside>
+
+----
+
+<x-section-title>Ruolo del FOSS</x-section-title> 
+
+App di messaggistica FOSS e Self-hosted **bypassarebbero** la legge:
+
+- Cosa potrebbe fare poi l'UE? **Obbligarci** ad usare app di messaggistica approvate?
+- **Esattamente** cosa ricade in questa legge? Il mio client mail che supporta **PGP** dovrebbe essere incluso?
+
+----
+
+<x-section-title>Ruolo del FOSS</x-section-title> 
+
+Oggi più che mai è importante **mobilitarsi** per proteggere il FOSS
+
+----
+
+Fonti e altre letture:
+
+- [Sito UE HLG going dark](https://home-affairs.ec.europa.eu/networks/high-level-group-hlg-access-data-effective-law-enforcement_en)
+- [EDRi](https://edri.org/)
+- [CSA Open letter](https://csa-scientist-open-letter.org/Sep2025)
+- [fightchatcontrol.eu](https://fightchatcontrol.eu/)
+
