@@ -7,27 +7,30 @@
 - Sensibile alle tematiche riguardanti la privacy online
 - Membro del POuL
 
-<small>Tutte le opinioni espresse durante questo talk sono le mie che possono differire da quelle del POuL o di altre associazioni legate al Linux Day</small> 
+<small>Tutte le opinioni espresse durante questo talk sono mie; possono differire da quelle del POuL o di altre associazioni coinvolte nel Linux Day</small> 
 
 ----
 
-## Obiettivi del talk
+## Argomenti di oggi
 
-- Analizzare lo **stato attuale** della normativa europea in tema di privacy come **GDPR** ed **AI Act**
-- **Europe Going Dark** & **HLG**
-- **Chat Control** ed esempi in altri paesi
-- Impatto sull'**open source**
+<ul>
+<li class="fragment"><strong>GDPR</strong> ed <strong>AI Act</strong></li>
+<li class="fragment"><strong>Europe Going Dark</strong> & <strong>HLG</strong></li>
+<li class="fragment"><strong>Chat Control</strong></li>
+<li class="fragment">Impatto sul <strong>FOSS</strong></li>
+</ul>
 
 ----
 
 ## Definizioni
 
-- **Backdoor**: è un metodo, spesso segreto, per passare oltre (aggirare, bypassare) la normale autenticazione in un prodotto, un sistema informatico, un crittosistema o un algoritmo
-- **crittografia end-to-end** (E2EE): è un modo per assicurarsi che i contenuti di un messaggio siano visibili solo a mittente e destinatario
+- **Backdoor**: è un sistema intenzionalmente integrato nel prodotto che permette di bypassare la normale autenticazione, in un sistema informatico, un crittosistema o un algoritmo
+
+- **Crittografia end-to-end** (E2EE): è un modo per assicurarsi che i contenuti di un messaggio siano visibili solo a mittente e destinatario
 
 ---
 
-# Stato attuale
+## Come siamo arrivati ad oggi
 
 ----
 
@@ -36,8 +39,8 @@
 Siamo nel **1998**:
 - Internet è esploso in popolarità, più di **150 milioni** di utenti
 - Nasce **Google**
-- **HTTPS** era stato inventato da 4 anni e **non era ancora diffuso**
-- L'UE pubblica la direttiva **95/46/CE**, un primo e timido tentativo per la protezioni dei nostri dati personali
+- **HTTPS** esisteva da solo 4 anni e **non era ancora molto diffuso**
+- L'UE pubblica la direttiva **95/46/CE**<small>[](https://eur-lex.europa.eu/legal-content/IT/TXT/HTML/?uri=CELEX:31995L0046)</small>, un primo e timido tentativo per la protezioni dei nostri dati personali
 - Internet viene percepito come uno **spazio libero ma potenzialmente pericoloso**
 
 ----
@@ -46,39 +49,39 @@ Siamo nel **1998**:
 
 ### Progetto ECHELON
 
-Nel 1998 **Duncan Campbell** pubblica un articolo intitolato ***Somebody's Listening*** dove descrive un programma mirato all'intercettazione ed al raccoglimento di dati appartenenti alla **popolazione civile** anche tramite internet
+Nel 1998 il noto giornalista investigativo **Duncan Campbell**<small><a href="https://en.wikipedia.org/wiki/Duncan_Campbell_(journalist,_born_1952)"></a></small> pubblica un articolo nel *New Statesman*<small><a href="https://en.wikipedia.org/wiki/New_Statesman"></a></small> intitolato ***Somebody's Listening***<small><a href="https://web.archive.org/web/20130614020755/http://www.duncancampbell.org/menu/journalism/newstatesman/newstatesman-1988/They%27ve%20got%20it%20taped.pdf"></a></small> dove descrive un programma mirato all'intercettazione ed al raccoglimento di dati appartenenti alla **popolazione civile** anche tramite internet 
 
-Il programma sarebbe stato attuato da: **Australia**, **Canada**, **Nuova Zelanda**, **Regno Unito** e **Stati Uniti**
+Il programma sarebbe stato attuato da **Australia**, **Canada**, **Nuova Zelanda**, **Regno Unito** e **Stati Uniti**, conosciuti come i ***Five Eyes***<small><a href="https://web.archive.org/web/20131226152235/http://www.europarl.europa.eu/sides/getDoc.do?pubRef=-%2F%2FEP%2F%2FNONSGML+REPORT+A5-2001-0264+0+DOC+PDF+V0%2F%2FEN&language=EN"></a></small>
 
 ----
 
 <x-section-title>ECHELON</x-section-title> 
 
-L'UE pubblica un report nel 2001 dove si legge che ECHELON **è capace** di intercettare:
+L'UE pubblica un report<small><a href="https://web.archive.org/web/20131226152235/http://www.europarl.europa.eu/sides/getDoc.do?pubRef=-%2F%2FEP%2F%2FNONSGML+REPORT+A5-2001-0264+0+DOC+PDF+V0%2F%2FEN&language=EN"></a></small> nel 2001 dove si legge che ECHELON **è capace** di intercettare:
 
 - Telefonate
 - Fax
 - **Email**
 - **Traffico internet**
 
-Snowden nel 2015 conferma l'esistenza del programma e del **raccoglimento** e della **conservazione** di dati riguardanti anche cittadini **europei**
+Snowden nel 2015 conferma l'esistenza del programma<small><a href="https://web.archive.org/web/20150922172422/http://www.documentcloud.org/documents/2189960-nwp-nsa.html"></a></small> e del **raccoglimento** e della **conservazione** di dati riguardanti anche cittadini **europei** <small><a href="https://web.archive.org/web/20131226152235/http://www.europarl.europa.eu/sides/getDoc.do?pubRef=-%2F%2FEP%2F%2FNONSGML+REPORT+A5-2001-0264+0+DOC+PDF+V0%2F%2FEN&language=EN"></a></small>
 
 ----
 
 <x-section-title>PRISM</x-section-title> 
 
 ## PRISM
-### Perchè il lupo perde il pelo ma non il vizio
+#### Perchè il lupo perde il pelo ma non il vizio
 
 ----
 
 <x-section-title>PRISM</x-section-title> 
 
-Nel **2013** Snowden pubblica dei documenti che parlano di **PRISM**, viene descritto come un programma di sorveglianza globale sul **traffico internet**.
+Nel **2013** Snowden pubblica dei documenti che parlano di **PRISM** <small><a href="https://www.ibtimes.co.uk/nsa-whistleblower-edward-snowden-479709"></a></small>, che viene descritto come un programma di sorveglianza su scala globale sul **traffico internet**. <small><a href="https://www.theguardian.com/world/2013/jun/06/us-tech-giants-nsa-data"></a></small>
 
-Il grande successo del programma è anche dovuto ad aziende come **Google**, **Facebook** e **Microsoft** e degli ISP americani
+Il grande successo del programma è anche dovuto alla collaborazione di aziende come **Google**, **Facebook**, **Microsoft** e degli ISP americani <small><a href="https://www.theguardian.com/world/2013/jun/06/us-tech-giants-nsa-data"></a></small>
 
-Anche in questo caso la privacy dei **cittadini europei** è stata messa a rischio
+Anche in questo caso la privacy dei **cittadini europei** è stata messa a rischio <small><a href="https://archive.is/kXatk"></a></small>
 
 ----
 
@@ -90,9 +93,9 @@ Anche in questo caso la privacy dei **cittadini europei** è stata messa a risch
 
 <x-section-title>GDPR</x-section-title> 
 
-Nel maggio **2016** viene pubblicata sulla gazzetta ufficiale dell'UE il **GDPR** (*General Data Protection Regulation*)
+Nel maggio **2016** viene pubblicata sulla gazzetta ufficiale dell'UE il **GDPR** (*General Data Protection Regulation*) <small><a href="https://eur-lex.europa.eu/eli/reg/2016/679/oj?locale=it"></a></small>
 
-L'obbiettivo è quello di **proteggere** i dati dei cittadini UE dalle aziende **a prescindere** dal luogo in cui i dati sono trattati e dalla sede legale
+L'obbiettivo è quello di **proteggere** i dati dei cittadini UE dalle aziende **a prescindere** dal luogo in cui i dati sono trattati e dalla sede legale di queste
 
 Si è cercato di introdurre il concetto di **“privacy by design and by default”**
 
@@ -118,7 +121,7 @@ Le deroghe sono definite dal GDPR stesso o altre disposizioni di legge
 
 <x-section-title>GDPR</x-section-title> 
 
-Il GDPR diventa un **esempio di legislazione** che viene ripreso da molti altri stati, un esempio è la legislazione in **California** e **Gran Bretagna**
+Il GDPR diventa un **esempio di legislazione** che viene ripreso da molti altri stati, un esempio è la legislazione in **California**<small><a href="https://en.wikipedia.org/wiki/California_Consumer_Privacy_Act"></a></small> e **Gran Bretagna**<small><a href="https://www.gov.uk/data-protection"></a></small>
 
 ----
 
@@ -138,13 +141,13 @@ Proposta nel **2021** e approvata nel **2024** punta a regolare i possibili **ri
 <x-section-title>AI Act</x-section-title> 
 
 Alcune delle pratiche vietate da questa legge includono:
-- sfruttamento della **vulnerabilità** legate a età, disabilità o condizione socio-economica
-- riconoscimento delle **emozioni** in ambiente lavorativo e istituzioni educative
-- **categorizzazione biometrica** per dedurre caratteristiche sensibili come orientamento sessuale, convinzioni religiose o opinioni politiche
-- **riconoscimento facciale** mediante **scraping**
-- **riconoscimento facciale in tempo reale** in spazi pubblici
+- Sfruttamento della **vulnerabilità** legate a età, disabilità o condizione socio-economica
+- Riconoscimento delle **emozioni** in ambiente lavorativo e istituzioni educative
+- **Categorizzazione biometrica** per dedurre caratteristiche sensibili come orientamento sessuale, convinzioni religiose o opinioni politiche
+- **Riconoscimento facciale** mediante **scraping**
+- **Riconoscimento facciale in tempo reale** in spazi pubblici
 
-Le autorità statali devono sottostare a questi obblighi
+Anche le autorità statali devono sottostare questi obblighi
 
 <aside class="notes">
     approfondimento su ultimo punto
@@ -154,11 +157,11 @@ Le autorità statali devono sottostare a questi obblighi
 
 <x-section-title>AI Act</x-section-title> 
 
-Il riconoscimento facciale in tempo reale è formalmente vietato **ma** può essere utilizzato con previa **autorizzazione** da parte di un’autorità giudiziaria o amministrativa, ma solo **in casi specifici** definiti dallo stesso AI Act
+Il *riconoscimento facciale in tempo reale* è formalmente vietato **ma** può essere utilizzato con previa **autorizzazione** da parte dell’autorità giudiziaria o amministrativa, ma solo **in casi specifici** definiti dallo stesso AI Act
 
 Inoltre, AI Act **non** si applica a sistemi IA "usati esclusivamente per scopi militari o di difesa"
 
-Il cambio di rotta dal GDPR inizia a farsi vedere <!-- .element: class="fragment" -->
+Un cambio di rotta dal GDPR inizia a farsi vedere <!-- .element: class="fragment" -->
 
 ---
 
@@ -192,7 +195,7 @@ La Commissione Europea ha istituito un **High-Level Group** (HLG) composto princ
 
 <x-section-title>HLG</x-section-title> 
 
-Nella pratica, alcune delle **raccomandazioni** dell'HLG che si possono leggere nel documento pubblicato il 15 novembre 2024 includono:
+Nella pratica, alcune delle **raccomandazioni** dell'HLG che si possono leggere nel documento pubblicato il 15 novembre 2024<small><a href="https://home-affairs.ec.europa.eu/document/download/4802e306-c364-4154-835b-e986a9a49281_en?filename=Concluding%20Report%20of%20the%20HLG%20on%20access%20to%20data%20for%20effective%20law%20enforcement_en.pdf"></a></small> includono:
 
 - L'**alleggerimento** delle leggi sulla **conservazione dei dati**
 - **"Lawful Access by Design"** ovvero, l'**obbligo** di strutturare l'applicazione in modo da consentire sempre l'**accesso** alle forze dell'ordine
@@ -257,7 +260,7 @@ La **Child Sexual Abuse Regulation** (CSAR) o **Chat Control** è un proposta di
 
 <x-section-title>Chat Control</x-section-title> 
 
-Quali sono le principali **critiche** mosse?
+Quali sono le principali **critiche**?
 
 - Chat Control è un rischio per la **privacy**
 - Chat Control **non** risolve il problema
@@ -267,10 +270,12 @@ Quali sono le principali **critiche** mosse?
 
 <x-section-title>Chat Control</x-section-title> 
 
-É un rischio per la **privacy** perché: 
+È un rischio per la **privacy** perché: 
 - Il "**Client Side Scanning**" (CSS) andrebbe a minare la base fondamentale della **E2EE**
-- Se effettivamente questa tecnologia venisse implementata, c'è un altissimo rischio di **abuso**
+- Se effettivamente questa tecnologia venisse implementata, c'è un altissimo rischio di **abuso** da parte dell'autorità giudiziaria
 - Il rischio di **falsi positivi** è troppo alto, si parlerebbe di migliaia di falsi positivi al giorno
+
+Questi rischi sono evidenziati da una lettera aperta<small><a href="https://csa-scientist-open-letter.org/Sep2025"></a></small> firmata da 807 professori ed esperti dell'ambito
 
 <aside class="notes">
     spiega che intendi per abuso
@@ -445,7 +450,7 @@ Oggi più che mai è importante **mobilitarsi** per proteggere il FOSS
 
 ----
 
-Fonti e altre letture:
+Letture consigliate:
 
 - [Sito UE HLG going dark](https://home-affairs.ec.europa.eu/networks/high-level-group-hlg-access-data-effective-law-enforcement_en)
 - [EDRi](https://edri.org/)
