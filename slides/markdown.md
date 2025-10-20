@@ -102,6 +102,13 @@ Anche in questo caso la privacy dei **cittadini europei** è stata messa a risch
 
 ----
 
+Nel leak del 2013 si può trovare questa slide<small><a href="https://www.washingtonpost.com/world/national-security/nsa-infiltrates-links-to-yahoo-google-data-centers-worldwide-snowden-documents-say/2013/10/30/e51d661e-4166-11e3-8b74-d89d714ca4dd_story.html"></a></small> riferita al progetto **MUSCOLAR** <small><a href="https://en.wikipedia.org/wiki/MUSCULAR"></a></small> 
+
+<img src="img/NSA_Muscular_Google_Cloud.jpg" alt="slide google" width="80%"/>
+
+
+----
+
 <x-section-title>GDPR</x-section-title> 
 
 # GDPR
