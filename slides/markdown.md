@@ -57,7 +57,7 @@ Il programma sarebbe stato attuato da **Australia**, **Canada**, **Nuova Zelanda
 
 <x-section-title>ECHELON</x-section-title> 
 
-L'UE pubblica un report<small><a href="https://web.archive.org/web/20131226152235/http://www.europarl.europa.eu/sides/getDoc.do?pubRef=-%2F%2FEP%2F%2FNONSGML+REPORT+A5-2001-0264+0+DOC+PDF+V0%2F%2FEN&language=EN"></a></small> nel 2001 dove si legge che ECHELON **è capace** di intercettare:
+L'UE pubblica un report<small><a href="https://web.archive.org/web/20131226152235/http://www.europarl.europa.eu/sides/getDoc.do?pubRef=-%2F%2FEP%2F%2FNONSGML+REPORT+A5-2001-0264+0+DOC+PDF+V0%2F%2FEN&language=EN"></a></small> nel 2001 dove si legge che il progetto ECHELON **avrebbe reso possibile** intercettare:
 
 - Telefonate
 - Fax
@@ -121,7 +121,7 @@ Le deroghe sono definite dal GDPR stesso o altre disposizioni di legge
 
 <x-section-title>GDPR</x-section-title> 
 
-Il GDPR diventa un **esempio di legislazione** che viene ripreso da molti altri stati, un esempio è la legislazione in **California**<small><a href="https://en.wikipedia.org/wiki/California_Consumer_Privacy_Act"></a></small> e **Gran Bretagna**<small><a href="https://www.gov.uk/data-protection"></a></small>
+Il GDPR diventa un **esempio di legislazione** che viene ripreso da molti altri stati,come in **California**<small><a href="https://en.wikipedia.org/wiki/California_Consumer_Privacy_Act"></a></small> e **Gran Bretagna**<small><a href="https://www.gov.uk/data-protection"></a></small>
 
 ----
 
@@ -134,7 +134,7 @@ Il GDPR diventa un **esempio di legislazione** che viene ripreso da molti altri 
 
 <x-section-title>AI Act</x-section-title> 
 
-Proposta nel **2021** e approvata nel **2024** punta a regolare i possibili **rischi** che comporta l'**intelligenza artificiale** per i cittadini UE
+Proposta nel **2021** e approvata nel **2024**, punta a regolare i possibili **rischi** che l'**intelligenza artificiale** comporta per i cittadini UE
 
 ----
 
@@ -353,8 +353,8 @@ Che cosa succede nel momento in cui un ente terzo **conferma** un **falso positi
 
 - Esistono mezzi molto accessibili per bypassare questo filtro, ad esempio **TOR**
 - Allo stato attuale la tecnologia di detection può essere **facilmente aggirata**
-- Le **risorse** delle forze dell'ordine sarebbero dirottate nell'inseguimento dei **falsi positivi**
-- La tecnologia che **non** da falsi negativi **non esiste**
+- Le **risorse** delle forze dell'ordine sarebbero dirottate nell'analisi dei **falsi positivi**
+- Una tecnologia che **non** restituisca falsi positivi **non esiste**
 
 ----
 
@@ -385,9 +385,9 @@ Per esempio:
 <x-section-title>Chat Control</x-section-title> 
 
 **Purtroppo**, abbiamo degli **esempi** concreti:
-- Nel Regno Unito sono stati "**censurati**" video riguardanti la guerra Russo-Ucraina ed il genocidio in Palestina <small>[](https://www.bbc.com/news/articles/cj3l0e4vr0ko)</small>
+- Nel Regno Unito (dove è attivo un sistema simile) sono stati "**censurati**" video riguardanti la guerra Russo-Ucraina ed il genocidio in Palestina <small>[](https://www.bbc.com/news/articles/cj3l0e4vr0ko)</small>
 - In Australia i cittadini dovranno verificare l'eta **prima** di usare un **motore di ricerca** <small>[](https://www.abc.net.au/news/2025-07-11/age-verification-search-engines/105516256)</small>
-- Nel Regno Unito si sta già parlando ad una **stretta legislativa** sulle VPN <small>[](https://www.bbc.com/news/articles/cn438z3ejxyo)</small>
+- Nel Regno Unito si sta già pensando ad una **stretta legislativa** sulle VPN <small>[](https://www.bbc.com/news/articles/cn438z3ejxyo)</small>
 
 ----
 
@@ -399,7 +399,7 @@ Per esempio:
 - Informare gli **altri**
 - Avvalerci dei nostri **diritti** da cittadini UE
 
-[fightchatcontrol.eu](https://fightchatcontrol.eu/) per tutte le info
+[fightchatcontrol.eu](https://fightchatcontrol.eu/) per ulteriori informazioni
 
 <aside class="notes">
     parla della possibilità di mandare email ai MEP
@@ -427,7 +427,7 @@ L'ultimo è avvenuto il 14 ottobre per il cambio di schieramento della **Germani
 La **reazione** mondo FOSS è stata **unita e decisa**:
 
 - Bisogna fare qualcosa, ed in fretta
-- Ad esempio, Signal minaccia di **non operare** più in UE in caso di Chat Control
+- Ad esempio, Signal minaccia di **non operare** più in UE in caso di entrata in vigore di Chat Control
 
 <aside class="notes">
     d'altronde, Free come free speech 
@@ -439,8 +439,8 @@ La **reazione** mondo FOSS è stata **unita e decisa**:
 
 App di messaggistica FOSS e Self-hosted **bypasserebbero** la legge:
 
-- Cosa potrebbe fare poi l'UE? **Obbligarci** ad usare app di messaggistica approvate?
-- **Esattamente** cosa ricade in questa legge? Il mio client mail che supporta **PGP** dovrebbe essere incluso?
+- Cosa potrebbe fare poi l'UE? **Obbligare** ad usare app di messaggistica approvate?
+- **Esattamente** cosa viene coperto da questa legge? Il mio client mail che supporta **PGP** dovrebbe essere incluso?
 
 ----
 
