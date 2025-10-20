@@ -24,7 +24,7 @@
 
 ## Definizioni
 
-- **Backdoor**: è un sistema intenzionalmente integrato nel prodotto che permette di bypassare la normale autenticazione, in un sistema informatico, un crittosistema o un algoritmo
+- **Backdoor**: è un sistema che consente di bypassare un meccanismo di autenticazione, o di agire in deroga ad esso (e.g., leggere dati cifrati)
 
 - **Crittografia end-to-end** (E2EE): è un modo per assicurarsi che i contenuti di un messaggio siano visibili solo a mittente e destinatario
 
@@ -42,6 +42,11 @@ Siamo nel **1998**:
 - **HTTPS** esisteva da solo 4 anni e **non era ancora molto diffuso**
 - L'UE pubblica la direttiva **95/46/CE**<small>[](https://eur-lex.europa.eu/legal-content/IT/TXT/HTML/?uri=CELEX:31995L0046)</small>, un primo e timido tentativo per la protezioni dei nostri dati personali
 - Internet viene percepito come uno **spazio libero ma potenzialmente pericoloso**
+
+<aside class="notes">
+    HTTPS praticamente solo per commercio online
+</aside>
+
 
 ----
 
@@ -68,6 +73,17 @@ Snowden nel 2015 conferma l'esistenza del programma<small><a href="https://web.a
 
 ----
 
+## Patriot Act
+
+Dopo gli attacchi del **2001** il presidente George W. Bush firma il **Patriot Act**<small><a href="https://www.ibtimes.co.uk/nsa-whistleblower-edward-snowden-479709"></a></small>
+
+
+La legge tra i suoi punti cardine, dava più possibilità al governo di intercettare i cittadini, incluso il traffico **internet**
+
+Una legge che facilitava la **sorveglianza** trova terreno fertile nel clima di **paura** post 2001
+
+----
+
 <x-section-title>PRISM</x-section-title> 
 
 ## PRISM
@@ -79,7 +95,8 @@ Snowden nel 2015 conferma l'esistenza del programma<small><a href="https://web.a
 
 Nel **2013** Snowden pubblica dei documenti che parlano di **PRISM** <small><a href="https://www.ibtimes.co.uk/nsa-whistleblower-edward-snowden-479709"></a></small>, che viene descritto come un programma di sorveglianza su scala globale sul **traffico internet**. <small><a href="https://www.theguardian.com/world/2013/jun/06/us-tech-giants-nsa-data"></a></small>
 
-Il grande successo del programma è anche dovuto alla collaborazione di aziende come **Google**, **Facebook**, **Microsoft** e degli ISP americani <small><a href="https://www.theguardian.com/world/2013/jun/06/us-tech-giants-nsa-data"></a></small>
+Il grande successo del programma è anche dovuto alla collaborazione di aziende come **Google**, **Facebook**, **Microsoft** e degli ISP americani <small><a href="https://www.theguardian.com/world/2013/jun/06/us-tech-giants-nsa-data"></a></small> che erano obbligati ad aiutare il governo dal **Patriot ACT**
+
 
 Anche in questo caso la privacy dei **cittadini europei** è stata messa a rischio <small><a href="https://archive.is/kXatk"></a></small>
 
@@ -95,7 +112,7 @@ Anche in questo caso la privacy dei **cittadini europei** è stata messa a risch
 
 Nel maggio **2016** viene pubblicata sulla gazzetta ufficiale dell'UE il **GDPR** (*General Data Protection Regulation*) <small><a href="https://eur-lex.europa.eu/eli/reg/2016/679/oj?locale=it"></a></small>
 
-L'obbiettivo è quello di **proteggere** i dati dei cittadini UE dalle aziende **a prescindere** dal luogo in cui i dati sono trattati e dalla sede legale di queste
+L'obbiettivo è quello di **proteggere** i dati dei cittadini UE restituendo la **proprietà** dei dati agli utenti. Le aziende devono garantire questo diritto **a prescindere** dal luogo in cui i dati sono trattati e dalla sede legale di queste
 
 Si è cercato di introdurre il concetto di **“privacy by design and by default”**
 
@@ -147,7 +164,7 @@ Alcune delle pratiche vietate da questa legge includono:
 - **Riconoscimento facciale** mediante **scraping**
 - **Riconoscimento facciale in tempo reale** in spazi pubblici
 
-Anche le autorità statali devono sottostare questi obblighi
+Anche le autorità statali devono sottostare a questi obblighi
 
 <aside class="notes">
     approfondimento su ultimo punto
@@ -157,7 +174,7 @@ Anche le autorità statali devono sottostare questi obblighi
 
 <x-section-title>AI Act</x-section-title> 
 
-Il *riconoscimento facciale in tempo reale* è formalmente vietato **ma** può essere utilizzato con previa **autorizzazione** da parte dell’autorità giudiziaria o amministrativa, ma solo **in casi specifici** definiti dallo stesso AI Act
+Il *riconoscimento facciale in tempo reale* è formalmente vietato **ma** può essere utilizzato previa **autorizzazione** da parte dell’autorità giudiziaria o amministrativa, ma solo **in casi specifici** definiti dallo stesso AI Act
 
 Inoltre, AI Act **non** si applica a sistemi IA "usati esclusivamente per scopi militari o di difesa"
 
@@ -176,7 +193,7 @@ Un cambio di rotta dal GDPR inizia a farsi vedere <!-- .element: class="fragment
 
 Il termine si riferisce ad un **acceso dibattito** in Europa: 
 
-Le **agenzia di sicurezza** sono **preoccupate** dal fatto che tecnologie come la crittografia end-to-end **non permettono** un accesso immediato ai contenuti delle conversazioni
+Le **agenzie di sicurezza** sono **preoccupate** dal fatto che tecnologie come la crittografia end-to-end **non permettono** un accesso immediato ai contenuti delle conversazioni
 
 
 ----
@@ -213,7 +230,7 @@ Nella pratica, alcune delle **raccomandazioni** dell'HLG che si possono leggere 
 
 <x-section-title>HLG</x-section-title> 
 
-Ma non è finita qua, HLG è stato **criticato** su altri due importantissimi punti:
+Ma non è finita qui, HLG è stato **criticato** su altri due importantissimi punti:
 
 - La **completa mancanza di trasparenza** nel processo di definizione delle raccomandazioni
 - Durante le riunioni hanno partecipato **prevalentemente** organi di polizia, e sono state escluse **associazioni** a difesa dei diritti dei cittadini
@@ -229,11 +246,17 @@ Ma non è finita qua, HLG è stato **criticato** su altri due importantissimi pu
 
 ----
 
-Ci sono stati **casi simili**?
+Che aspetto ha dall'esterno una **backdoor deployata**?
 
-Nel **2006** l'NSA ha presentato un algoritmo chiamato **Dual Elliptic Curve** che era fondamentalmente fallato. Nel 2013 dai Leak di **Snowden** si è iniziato a parlare di una **backdoor** inserita all'interno dell'algoritmo.
+Nel **2006** l'NSA ha presentato un algoritmo chiamato **Dual Elliptic Curve** (Dual EC-DRBG) <small><a href="https://en.wikipedia.org/wiki/Dual_EC_DRBG"></a></small> . L'algoritmo consente a solo chi ha conoscenza di un segreto crittograficamente non indovinabile di romperlo: è un esempio di **No-One But Us** (NOBUS) backdoor 
 
-[Fonte](https://en.wikipedia.org/wiki/Dual_EC_DRBG)
+**Snowden** nel 2013 ne conferma l'esistenza <small><a href="https://www.theguardian.com/world/2013/sep/05/nsa-gchq-encryption-codes-security"></a></small> <small><a href="https://archive.nytimes.com/bits.blogs.nytimes.com/2013/09/10/government-announces-steps-to-restore-confidence-on-encryption-standards/"></a></small>
+
+----
+
+In uno dei **documenti**<small><a href="https://www.eff.org/files/2014/04/09/20130905-guard-sigint_enabling.pdf"></a></small> trapelati si legge come lo scopo dell'NSA fosse quello di 
+
+"**influenzare segretamente e/o sfruttare apertamente i design dei prodotti commerciali**"
 
 ---
 
@@ -251,9 +274,9 @@ La **Child Sexual Abuse Regulation** (CSAR) o **Chat Control** è un proposta di
 **Inclusa** l'implementazione di un sistema di **rivelazione automatico** del materiale pedopornografico (**CSAM**) da parte delle piattaforme digitali che operano in Unione Europea
 
 <aside class="notes">
-    sottolineare il paradosso tra child sexual abuse regulation e l'obbiettivo pratico
+sottolineare il paradosso tra child sexual abuse regulation e l'obbiettivo pratico
 
-    e che questa è l'idea di partenza
+e che questa è l'idea di partenza
 </aside>
 
 ----
@@ -278,12 +301,15 @@ Quali sono le principali **critiche**?
 Questi rischi sono evidenziati da una lettera aperta<small><a href="https://csa-scientist-open-letter.org/Sep2025"></a></small> firmata da 807 professori ed esperti dell'ambito
 
 <aside class="notes">
-    spiega che intendi per abuso
+più che minare E2EE fa side-stepping: legge in chiaro prima che parta
 
-    secondo gli accademici (807) della CSA Academia Open Letter, la tecnologia necessaria per CSAR arriverà tra 10-20 anni
-    il perchè viene spiegato molto in dettaglio nella suddetta lettera
+spiega che intendi per abuso, o anche di sfiga, che succede se si perde una copia del tool per la bakdoor?
 
-    lettera firmata anche da: Agosta, Barenghi, Pelosi, Periello, Zanero
+conta che 1 su 10k è già un bello score per un classificatore, ma 1 su 10k su una popolazione di 50M persone sono 5k innocenti garantiti sospettati
+
+secondo gli accademici (807) della CSA Academia Open Letter, la tecnologia necessaria per CSAR arriverà tra 10-20 anni
+
+lettera firmata anche da: Agosta, Barenghi, Pelosi, Periello, Zanero
 </aside>
 
 ----
@@ -439,14 +465,14 @@ La **reazione** mondo FOSS è stata **unita e decisa**:
 
 App di messaggistica FOSS e Self-hosted **bypasserebbero** la legge:
 
-- Cosa potrebbe fare poi l'UE? **Obbligare** ad usare app di messaggistica approvate?
+- Cosa potrebbe fare poi l'UE? **Obbligare** ad usare app di messaggistica approvate? Si rischia di avere la versione europea di **WeChat**?
 - **Esattamente** cosa viene coperto da questa legge? Il mio client mail che supporta **PGP** dovrebbe essere incluso?
 
 ----
 
 <x-section-title>Ruolo del FOSS</x-section-title> 
 
-Oggi più che mai è importante **mobilitarsi** per proteggere il FOSS
+Oggi più che mai è importante **mobilitarsi** per proteggere il FOSS ed i **propri dati**
 
 ----
 
