@@ -124,7 +124,7 @@ L'obbiettivo è quello di **proteggere** i dati dei cittadini UE restituendo la 
 Si è cercato di introdurre il concetto di **“privacy by design and by default”**
 
 <aside class="notes">
-    "privacy by design and by default" concetto importantissimo per dopo
+"privacy by design and by default" concetto importantissimo per dopo
 </aside>
 
 ----
@@ -138,14 +138,14 @@ Anche le **autorità pubbliche** si devono attenere al regolamento, con deroghe 
 Le deroghe sono definite dal GDPR stesso o altre disposizioni di legge
 
 <aside class="notes">
-    dire che è ragionevole
+dire che è ragionevole
 </aside>
 
 ----
 
 <x-section-title>GDPR</x-section-title> 
 
-Il GDPR diventa un **esempio di legislazione** che viene ripreso da molti altri stati,come in **California**<small><a href="https://en.wikipedia.org/wiki/California_Consumer_Privacy_Act"></a></small> e **Gran Bretagna**<small><a href="https://www.gov.uk/data-protection"></a></small>
+Il GDPR diventa un **esempio di legislazione** che viene ripreso da molti altri stati, come la **California**<small><a href="https://en.wikipedia.org/wiki/California_Consumer_Privacy_Act"></a></small> e la **Gran Bretagna**<small><a href="https://www.gov.uk/data-protection"></a></small>
 
 ----
 
@@ -174,7 +174,7 @@ Alcune delle pratiche vietate da questa legge includono:
 Anche le autorità statali devono sottostare a questi obblighi
 
 <aside class="notes">
-    approfondimento su ultimo punto
+approfondimento su ultimo punto
 </aside>
 
 ----
@@ -212,7 +212,7 @@ Le **agenzie di sicurezza** sono **preoccupate** dal fatto che tecnologie come l
 La Commissione Europea ha istituito un **High-Level Group** (HLG) composto principalmente da rappresentanti delle forze dell'ordine per esplorare vie **legali e tecniche** per permettere alle autorità di **aggirare la crittografia**
 
 <aside class="notes">
-    WTF??!
+WTF??!
 </aside>
 
 ----
@@ -225,12 +225,10 @@ Nella pratica, alcune delle **raccomandazioni** dell'HLG che si possono leggere 
 - **"Lawful Access by Design"** ovvero, l'**obbligo** di strutturare l'applicazione in modo da consentire sempre l'**accesso** alle forze dell'ordine
 
 <aside class="notes">
-    spiegare conservazione dei dati #todo
-
-    In pratica, una backdoor di stato
-
-    come siamo arrivati qua dal privacy by design?!
-    Non più store now, decrypt later... ma direttamente decrypt and store?!
+spiegare conservazione dei dati #todo
+In pratica, una backdoor di stato
+come siamo arrivati qua dal privacy by design?!
+Non più store now, decrypt later... ma direttamente decrypt and store?!
 </aside>
 
 ----
@@ -246,9 +244,9 @@ Ma non è finita qui, HLG è stato **criticato** su altri due importantissimi pu
 > Si è passato da HLEG (High-Level Expert Group) ad HLG (High-Level Group)
 
 <aside class="notes">
-    non ironicamente
+non ironicamente
 
-    quest'ultima cosa da prendere con le pinze, EDRi affidabile ma non ho trovato troppe prove
+quest'ultima cosa da prendere con le pinze, EDRi affidabile ma non ho trovato troppe prove
 </aside>
 
 ----
@@ -358,8 +356,8 @@ Possiamo fidarci del fatto che il materiale **non venga divulgato**?
 [Tesla](https://www.reuters.com/technology/tesla-workers-shared-sensitive-images-recorded-by-customer-cars-2023-04-06/) <!-- .element: class="fragment" -->
 
 <aside class="notes">
-    successa in california (simil GDPR)
-    le tesla registrano sempre => dipendenti accedevano senza problemi =>tra il 2019 e il 2022 si mandano i funny moments su whatsapp
+successa in california (simil GDPR)
+le tesla registrano sempre => dipendenti accedevano senza problemi =>tra il 2019 e il 2022 si mandano i funny moments su whatsapp
 </aside>
 
 ----
@@ -373,9 +371,9 @@ Che cosa succede nel momento in cui un ente terzo **conferma** un **falso positi
 [Google](https://www.forbesindia.com/article/news/a-dad-took-photos-of-his-naked-toddler-for-the-doctor-google-flagged-him-as-a-criminal/79159/1) <!-- .element: class="fragment" -->
 
 <aside class="notes">
-    ente terzo non ha il contesto
+ente terzo non ha il contesto
 
-    nel 2021 un papà di San Francisco ha mandato al pediatra una foto dei genitali del figlio neonato per motivi medici=>google foto che scansiona tutto ha flaggato la foto=>indagato per pedofilia con danno di immagine e non è mai riuscito a riottenere l'account indietro
+nel 2021 un papà di San Francisco ha mandato al pediatra una foto dei genitali del figlio neonato per motivi medici=>google foto che scansiona tutto ha flaggato la foto=>indagato per pedofilia con danno di immagine e non è mai riuscito a riottenere l'account indietro
 </aside>
 
 ----
@@ -435,7 +433,7 @@ Per esempio:
 [fightchatcontrol.eu](https://fightchatcontrol.eu/) per ulteriori informazioni
 
 <aside class="notes">
-    parla della possibilità di mandare email ai MEP
+parla della possibilità di mandare email ai MEP
 </aside>
 
 ----
@@ -463,7 +461,7 @@ La **reazione** mondo FOSS è stata **unita e decisa**:
 - Ad esempio, Signal minaccia di **non operare** più in UE in caso di entrata in vigore di Chat Control
 
 <aside class="notes">
-    d'altronde, Free come free speech 
+d'altronde, Free come free speech 
 </aside>
 
 ----
