@@ -280,7 +280,7 @@ In uno dei **documenti**<small><a href="https://www.eff.org/files/2014/04/09/201
 
 La **Child Sexual Abuse Regulation** (CSAR) o **Chat Control** è un proposta di regolamento Europeo che mira a prevenire la diffusione di materiale pedopornografico tramite una serie di misure di scansione dei **messaggi privati** sulle varie piattaforme digitali
 
-**Inclusa** l'implementazione di un sistema di **rivelazione automatico** del materiale pedopornografico (**CSAM**) da parte delle piattaforme digitali che operano in Unione Europea
+**Inclusa** l'implementazione di un sistema di **rilevazione automatico** del materiale pedopornografico (**CSAM**) da parte delle piattaforme digitali che operano in Unione Europea
 
 <aside class="notes">
 sottolineare il paradosso tra child sexual abuse regulation e l'obbiettivo pratico
@@ -348,7 +348,7 @@ Cosa potrebbe andare storto nel **condividere** materiale con un **ente terzo**?
 - Il materiale smette di essere **confidenziale**
 - **Una persona** entra in possesso e **visiona** il materiale 
 
-<span class="fragment">Nota bene: i falsi positivi sono ancora più probabile con materiale a **sfondo sessuale**</span>
+<span class="fragment">Nota bene: i falsi positivi sono ancora più probabili con materiale a **sfondo sessuale**</span>
 
 ----
 
