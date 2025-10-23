@@ -44,7 +44,7 @@ Siamo nel **1998**:
 - Internet viene percepito come uno **spazio libero ma potenzialmente pericoloso**
 
 <aside class="notes">
-    HTTPS praticamente solo per commercio online
+HTTPS praticamente solo per commercio online
 </aside>
 
 
@@ -245,7 +245,6 @@ Ma non è finita qui, HLG è stato **criticato** su altri due importantissimi pu
 
 <aside class="notes">
 non ironicamente
-
 quest'ultima cosa da prendere con le pinze, EDRi affidabile ma non ho trovato troppe prove
 </aside>
 
@@ -280,7 +279,6 @@ La **Child Sexual Abuse Regulation** (CSAR) o **Chat Control** è un proposta di
 
 <aside class="notes">
 sottolineare il paradosso tra child sexual abuse regulation e l'obbiettivo pratico
-
 e che questa è l'idea di partenza
 </aside>
 
@@ -307,13 +305,9 @@ Questi rischi sono evidenziati da una lettera aperta<small><a href="https://csa-
 
 <aside class="notes">
 più che minare E2EE fa side-stepping: legge in chiaro prima che parta
-
 spiega che intendi per abuso, o anche di sfiga, che succede se si perde una copia del tool per la bakdoor?
-
 conta che 1 su 10k è già un bello score per un classificatore, ma 1 su 10k su una popolazione di 50M persone sono 5k innocenti garantiti sospettati
-
 secondo gli accademici (807) della CSA Academia Open Letter, la tecnologia necessaria per CSAR arriverà tra 10-20 anni
-
 lettera firmata anche da: Agosta, Barenghi, Pelosi, Periello, Zanero
 </aside>
 
@@ -372,7 +366,6 @@ Che cosa succede nel momento in cui un ente terzo **conferma** un **falso positi
 
 <aside class="notes">
 ente terzo non ha il contesto
-
 nel 2021 un papà di San Francisco ha mandato al pediatra una foto dei genitali del figlio neonato per motivi medici=>google foto che scansiona tutto ha flaggato la foto=>indagato per pedofilia con danno di immagine e non è mai riuscito a riottenere l'account indietro
 </aside>
 
