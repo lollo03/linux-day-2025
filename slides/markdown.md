@@ -41,7 +41,7 @@ Siamo nel **1998**:
 - Nasce **Google**
 - **HTTPS** esisteva da solo 4 anni e **non era ancora molto diffuso**
 - L'UE pubblica la direttiva **95/46/CE**<small>[](https://eur-lex.europa.eu/legal-content/IT/TXT/HTML/?uri=CELEX:31995L0046)</small>, un primo e timido tentativo per la protezioni dei nostri dati personali
-- Internet viene percepito come uno **spazio libero ma potenzialmente pericoloso**
+<li class="fragment">Internet viene percepito come uno spazio <strong>libero ma potenzialmente pericoloso</strong></li>
 
 <aside class="notes">
 HTTPS praticamente solo per commercio online
@@ -56,7 +56,7 @@ HTTPS praticamente solo per commercio online
 
 Nel 1998 il noto giornalista investigativo **Duncan Campbell**<small><a href="https://en.wikipedia.org/wiki/Duncan_Campbell_(journalist,_born_1952)"></a></small> pubblica un articolo nel *New Statesman*<small><a href="https://en.wikipedia.org/wiki/New_Statesman"></a></small> intitolato ***Somebody's Listening***<small><a href="https://web.archive.org/web/20130614020755/http://www.duncancampbell.org/menu/journalism/newstatesman/newstatesman-1988/They%27ve%20got%20it%20taped.pdf"></a></small> dove descrive un programma mirato all'intercettazione ed al raccoglimento di dati appartenenti alla **popolazione civile** anche tramite internet 
 
-Il programma sarebbe stato attuato da **Australia**, **Canada**, **Nuova Zelanda**, **Regno Unito** e **Stati Uniti**, conosciuti come i ***Five Eyes***<small><a href="https://web.archive.org/web/20131226152235/http://www.europarl.europa.eu/sides/getDoc.do?pubRef=-%2F%2FEP%2F%2FNONSGML+REPORT+A5-2001-0264+0+DOC+PDF+V0%2F%2FEN&language=EN"></a></small>
+<span class="fragment">Il programma sarebbe stato attuato da **Australia**, **Canada**, **Nuova Zelanda**, **Regno Unito** e **Stati Uniti**, conosciuti come i ***Five Eyes***<small><a href="https://web.archive.org/web/20131226152235/http://www.europarl.europa.eu/sides/getDoc.do?pubRef=-%2F%2FEP%2F%2FNONSGML+REPORT+A5-2001-0264+0+DOC+PDF+V0%2F%2FEN&language=EN"></a></small></span>
 
 ----
 
@@ -69,7 +69,7 @@ L'UE pubblica un report<small><a href="https://web.archive.org/web/2013122615223
 - **Email**
 - **Traffico internet**
 
-Snowden nel 2015 conferma l'esistenza del programma<small><a href="https://web.archive.org/web/20150922172422/http://www.documentcloud.org/documents/2189960-nwp-nsa.html"></a></small> e del **raccoglimento** e della **conservazione** di dati riguardanti anche cittadini **europei** <small><a href="https://web.archive.org/web/20131226152235/http://www.europarl.europa.eu/sides/getDoc.do?pubRef=-%2F%2FEP%2F%2FNONSGML+REPORT+A5-2001-0264+0+DOC+PDF+V0%2F%2FEN&language=EN"></a></small>
+<span class="fragment">Snowden nel 2015 conferma l'esistenza del programma<small><a href="https://web.archive.org/web/20150922172422/http://www.documentcloud.org/documents/2189960-nwp-nsa.html"></a></small> e del **raccoglimento** e della **conservazione** di dati riguardanti anche cittadini **europei** <small><a href="https://web.archive.org/web/20131226152235/http://www.europarl.europa.eu/sides/getDoc.do?pubRef=-%2F%2FEP%2F%2FNONSGML+REPORT+A5-2001-0264+0+DOC+PDF+V0%2F%2FEN&language=EN"></a></small></span>
 
 ----
 
@@ -80,7 +80,7 @@ Dopo gli attacchi del **2001** il presidente George W. Bush firma il **Patriot A
 
 La legge tra i suoi punti cardine, dava più possibilità al governo di intercettare i cittadini, incluso il traffico **internet**
 
-Una legge che facilitava la **sorveglianza** trova terreno fertile nel clima di **paura** post 2001
+<span class="fragment">Una legge che facilitava la **sorveglianza** trova terreno fertile nel clima di **paura** post 2001</span>
 
 ----
 
@@ -95,10 +95,10 @@ Una legge che facilitava la **sorveglianza** trova terreno fertile nel clima di 
 
 Nel **2013** Snowden pubblica dei documenti che parlano di **PRISM** <small><a href="https://www.ibtimes.co.uk/nsa-whistleblower-edward-snowden-479709"></a></small>, che viene descritto come un programma di sorveglianza su scala globale sul **traffico internet**. <small><a href="https://www.theguardian.com/world/2013/jun/06/us-tech-giants-nsa-data"></a></small>
 
-Il grande successo del programma è anche dovuto alla collaborazione di aziende come **Google**, **Facebook**, **Microsoft** e degli ISP americani <small><a href="https://www.theguardian.com/world/2013/jun/06/us-tech-giants-nsa-data"></a></small> che erano obbligati ad aiutare il governo dal **Patriot ACT**
+<span class="fragment">Il grande successo del programma è anche dovuto alla collaborazione di aziende come **Google**, **Facebook**, **Microsoft** e degli ISP americani <small><a href="https://www.theguardian.com/world/2013/jun/06/us-tech-giants-nsa-data"></a></small> che erano obbligati ad aiutare il governo dal **Patriot ACT**</span>
 
 
-Anche in questo caso la privacy dei **cittadini europei** è stata messa a rischio <small><a href="https://archive.is/kXatk"></a></small>
+<span class="fragment">Anche in questo caso la privacy dei **cittadini europei** è stata messa a rischio <small><a href="https://archive.is/kXatk"></a></small></span>
 
 ----
 
@@ -106,6 +106,9 @@ Nel leak del 2013 si può trovare questa slide<small><a href="https://www.washin
 
 <img src="img/NSA_Muscular_Google_Cloud.jpg" alt="slide google" width="80%"/>
 
+<aside class="notes">
+programma di NSA e UK, wiretap di traffico internet tra datacenter di google e yahoo
+</aside>
 
 ----
 
@@ -121,7 +124,7 @@ Nel maggio **2016** viene pubblicata sulla gazzetta ufficiale dell'UE il **GDPR*
 
 L'obbiettivo è quello di **proteggere** i dati dei cittadini UE restituendo la **proprietà** dei dati agli utenti. Le aziende devono garantire questo diritto **a prescindere** dal luogo in cui i dati sono trattati e dalla sede legale di queste
 
-Si è cercato di introdurre il concetto di **“privacy by design and by default”**
+<span class="fragment">Si è cercato di introdurre il concetto di **“privacy by design and by default”**</span>
 
 <aside class="notes">
 "privacy by design and by default" concetto importantissimo per dopo
@@ -165,13 +168,15 @@ Proposta nel **2021** e approvata nel **2024**, punta a regolare i possibili **r
 <x-section-title>AI Act</x-section-title> 
 
 Alcune delle pratiche vietate da questa legge includono:
-- Sfruttamento della **vulnerabilità** legate a età, disabilità o condizione socio-economica
-- Riconoscimento delle **emozioni** in ambiente lavorativo e istituzioni educative
-- **Categorizzazione biometrica** per dedurre caratteristiche sensibili come orientamento sessuale, convinzioni religiose o opinioni politiche
-- **Riconoscimento facciale** mediante **scraping**
-- **Riconoscimento facciale in tempo reale** in spazi pubblici
+<ul>
+<li> Sfruttamento della <strong>vulnerabilità</strong> legate a età, disabilità o condizione socio-economica</li>
+<li class="fragment"> Riconoscimento delle <strong>emozioni</strong> in ambiente lavorativo e istituzioni educative</li>
+<li class="fragment"> <strong>Categorizzazione biometrica</strong> per dedurre caratteristiche sensibili come orientamento sessuale, convinzioni religiose o opinioni politiche</li>
+<li class="fragment"> <strong>Riconoscimento facciale</strong> mediante <strong>scraping</strong></li>
+<li class="fragment"> <strong>Riconoscimento facciale in tempo reale</strong> in spazi pubblici</li>
+</ul>
 
-Anche le autorità statali devono sottostare a questi obblighi
+<span class="fragment">Anche le autorità statali devono sottostare a questi obblighi</span>
 
 <aside class="notes">
 approfondimento su ultimo punto
@@ -222,7 +227,7 @@ WTF??!
 Nella pratica, alcune delle **raccomandazioni** dell'HLG che si possono leggere nel documento pubblicato il 15 novembre 2024<small><a href="https://home-affairs.ec.europa.eu/document/download/4802e306-c364-4154-835b-e986a9a49281_en?filename=Concluding%20Report%20of%20the%20HLG%20on%20access%20to%20data%20for%20effective%20law%20enforcement_en.pdf"></a></small> includono:
 
 - L'**alleggerimento** delle leggi sulla **conservazione dei dati**
-- **"Lawful Access by Design"** ovvero, l'**obbligo** di strutturare l'applicazione in modo da consentire sempre l'**accesso** alle forze dell'ordine
+<li class="fragment"><strong>"Lawful Access by Design"</strong> ovvero, l'<strong>obbligo</strong> di strutturare l'applicazione in modo da consentire sempre l'<strong>accesso</strong> alle forze dell'ordine</li>
 
 <aside class="notes">
 spiegare conservazione dei dati #todo
@@ -241,7 +246,7 @@ Ma non è finita qui, HLG è stato **criticato** su altri due importantissimi pu
 - Durante le riunioni hanno partecipato **prevalentemente** organi di polizia, e sono state escluse **associazioni** a difesa dei diritti dei cittadini
 - La **mancanza di esperti** durante le consultazioni
 
-> Si è passato da HLEG (High-Level Expert Group) ad HLG (High-Level Group)
+<blockquote class="fragment">Si è passato da HLEG (High-Level Expert Group) ad HLG (High-Level Group)</blockquote>
 
 <aside class="notes">
 non ironicamente
@@ -260,7 +265,7 @@ Nel **2006** l'NSA ha presentato un algoritmo chiamato **Dual Elliptic Curve** (
 
 In uno dei **documenti**<small><a href="https://www.eff.org/files/2014/04/09/20130905-guard-sigint_enabling.pdf"></a></small> trapelati si legge come lo scopo dell'NSA fosse quello di 
 
-"**influenzare segretamente e/o sfruttare apertamente i design dei prodotti commerciali**"
+<span class="fragment">"**influenzare segretamente e/o sfruttare apertamente i design dei prodotti commerciali**"</span>
 
 ---
 
@@ -297,11 +302,13 @@ Quali sono le principali **critiche**?
 <x-section-title>Chat Control</x-section-title> 
 
 È un rischio per la **privacy** perché: 
-- Il "**Client Side Scanning**" (CSS) andrebbe a minare la base fondamentale della **E2EE**
-- Se effettivamente questa tecnologia venisse implementata, c'è un altissimo rischio di **abuso** da parte dell'autorità giudiziaria
-- Il rischio di **falsi positivi** è troppo alto, si parlerebbe di migliaia di falsi positivi al giorno
+<ul>
+<li> Il "<strong>Client Side Scanning</strong>" (CSS) andrebbe a minare la base fondamentale della <strong>E2EE</strong></li>
+<li class="fragment"> Se effettivamente questa tecnologia venisse implementata, c'è un altissimo rischio di <strong>abuso</strong> da parte dell'autorità giudiziaria</li>
+<li class="fragment"> Il rischio di <strong>falsi positivi</strong> è troppo alto, si parlerebbe di migliaia di falsi positivi al giorno</li>
+</ul>
 
-Questi rischi sono evidenziati da una lettera aperta<small><a href="https://csa-scientist-open-letter.org/Sep2025"></a></small> firmata da 807 professori ed esperti dell'ambito
+<span class="fragment">Questi rischi sono evidenziati da una lettera aperta<small><a href="https://csa-scientist-open-letter.org/Sep2025"></a></small> firmata da 807 professori ed esperti dell'ambito</span>
 
 <aside class="notes">
 più che minare E2EE fa side-stepping: legge in chiaro prima che parta
@@ -325,10 +332,12 @@ Perché mi devo preoccupare dei falsi positivi?
 
 Un rilevamento **positivo** comporta:
 
-1) La verifica **manuale** del contenuto da parte di un ente esterno
-2) In caso di conferma, la **segnalazione** alle forze dell'ordine
-3) **Segnalazione** da parte delle forze dell'ordine al **PM** che provvede all'iscrizione della notizia di reato
-4) Avvio delle **indagini preliminari**
+<ol>
+<li>La verifica <strong>manuale</strong> del contenuto da parte di un ente esterno
+<li class="fragment">In caso di conferma, la <strong>segnalazione</strong> alle forze dell'ordine
+<li class="fragment"><strong>Segnalazione</strong> da parte delle forze dell'ordine al <strong>PM</strong> che provvede all'iscrizione della notizia di reato
+<li class="fragment">Avvio delle <strong>indagini preliminari</strong>
+</ol>
 
 ----
 
@@ -375,10 +384,12 @@ nel 2021 un papà di San Francisco ha mandato al pediatra una foto dei genitali 
 
 **Non** risolve il problema perché:
 
-- Esistono mezzi molto accessibili per bypassare questo filtro, ad esempio **TOR**
-- Allo stato attuale la tecnologia di detection può essere **facilmente aggirata**
-- Le **risorse** delle forze dell'ordine sarebbero dirottate nell'analisi dei **falsi positivi**
-- Una tecnologia che **non** restituisca falsi positivi **non esiste**
+<ul>
+<li>Esistono mezzi molto accessibili per bypassare questo filtro, ad esempio <strong>TOR</strong>
+<li class="fragment">Allo stato attuale la tecnologia di detection può essere <strong>facilmente aggirata</strong>
+<li class="fragment">Le <strong>risorse</strong> delle forze dell'ordine sarebbero dirottate nell'analisi dei <strong>falsi positivi</strong>
+<li class="fragment">Una tecnologia che <strong>non</strong> restituisca falsi positivi <strong>non esiste</strong>
+</ul>
 
 ----
 
@@ -450,7 +461,7 @@ L'ultimo è avvenuto il 14 ottobre per il cambio di schieramento della **Germani
 
 La **reazione** mondo FOSS è stata **unita e decisa**:
 
-- Bisogna fare qualcosa, ed in fretta
+- Bisogna fare qualcosa, ed in fretta per fermare Chat Control
 - Ad esempio, Signal minaccia di **non operare** più in UE in caso di entrata in vigore di Chat Control
 
 <aside class="notes">
@@ -463,8 +474,10 @@ d'altronde, Free come free speech
 
 App di messaggistica FOSS e Self-hosted **bypasserebbero** la legge:
 
-- Cosa potrebbe fare poi l'UE? **Obbligare** ad usare app di messaggistica approvate? Si rischia di avere la versione europea di **WeChat**?
-- **Esattamente** cosa viene coperto da questa legge? Il mio client mail che supporta **PGP** dovrebbe essere incluso?
+<ul>
+<li>Cosa potrebbe fare poi l'UE? <strong>Obbligare</strong> ad usare app di messaggistica approvate? Si rischia di avere la versione europea di <strong>WeChat</strong>?
+<li class="fragment"><strong>Esattamente</strong> cosa viene coperto da questa legge? Il mio client mail che supporta <strong>PGP</strong> dovrebbe essere incluso?
+<ul>
 
 ----
 
