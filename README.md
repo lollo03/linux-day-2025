@@ -1,4 +1,4 @@
-# TALK GDRP 2025 Linux Day
+# TALK GDPR 2025 Linux Day
 
 Titolo: Dal GDPR al Grande Fratello? L’Europa di fronte alla sorveglianza digitale
 
